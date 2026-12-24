@@ -1,0 +1,7 @@
+changed,learning_rate,activation,dropout,seed,best_epoch,val_loss,val_accuracy,train_accuracy
+learning rate,0.1,ReLU,0.0,42,20,0.2933,0.9016,0.9483
+learning rate,0.03,ReLU,0.0,42,20,0.2948,0.8933,0.9173
+learning rate,0.01,ReLU,0.0,42,19,0.3428,0.8784,0.8826
+activation,0.1,Tanh,0.0,42,19,0.2908,0.8981,0.9353
+activation,0.1,Sigmoid,0.0,42,19,0.3366,0.8795,0.8826
+dropout,0.1,Tanh,0.2,42,18,0.2946,0.8935,0.9147
